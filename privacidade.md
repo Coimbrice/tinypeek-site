@@ -2,10 +2,9 @@
 title: Política de privacidade
 permalink: /privacidade/
 ---
-
 # Política de privacidade do Tiny Peek
 
-Última atualização: 27 de outubro de 2026
+Última atualização: 1º de novembro de 2026
 
 O Tiny Peek mostra no seu relógio Wear OS as informações de notificações de outros aplicativos, como aplicativos
 de corrida e de entrega. Assim, você acompanha o que importa sem precisar tirar o celular do bolso. Esta página
@@ -15,7 +14,8 @@ explica quais informações o app usa, onde elas ficam e como apagá-las.
 
 - O Tiny Peek só usa as notificações dos aplicativos compatíveis, listados abaixo.
 - As informações vão apenas do seu celular para o seu relógio.
-- O app não tem servidor, não tem acesso à internet e não envia nada para nós nem para outras empresas.
+- O app não tem servidor e não envia essas informações para nós nem para outras empresas.
+- As compras do Tiny Peek Pro são feitas pela Google Play. O app nunca recebe seus dados de pagamento.
 - Não há conta, anúncios nem rastreamento.
 
 ## Aplicativos compatíveis
@@ -46,7 +46,7 @@ Das notificações dos aplicativos compatíveis, o app usa apenas o que aparece 
 
 As informações são enviadas apenas para o relógio pareado com o seu celular. Essa conexão é feita pelo próprio
 Wear OS, sistema do Google, pelo mesmo caminho que o celular usa para falar com o relógio. O Tiny Peek não tem
-servidor próprio, e nem o app do celular nem o do relógio têm permissão de acesso à internet.
+servidor próprio e não envia essas informações pela internet.
 
 Não vendemos, compartilhamos nem usamos essas informações para publicidade.
 
@@ -56,6 +56,20 @@ Não vendemos, compartilhamos nem usamos essas informações para publicidade.
   cor, placa e se o pedido foi cancelado. O código de confirmação (PIN) não é guardado. Esse histórico fica só no
   armazenamento do app.
 - **No relógio:** apenas as informações do último pedido, que são substituídas quando chega um novo.
+- **Sobre o Tiny Peek Pro, no celular:** se o Pro foi comprado, quantas corridas grátis já foram usadas e a placa
+  (ou, sem placa, o nome do motorista) da última corrida contada no teste grátis, para não contar a mesma corrida
+  duas vezes.
+
+## Compras
+
+O Tiny Peek é grátis para baixar, e o Tiny Peek Pro pode ser comprado dentro do app, como compra única ou
+assinatura anual. O pagamento é feito pelo sistema da Google Play, que segue a
+[Política de Privacidade do Google](https://policies.google.com/privacy). O app recebe da Google Play apenas a
+confirmação de que o Pro foi comprado e nunca tem acesso aos seus dados de pagamento.
+
+Para isso, o app do celular tem permissão de acesso à internet, usada apenas pela biblioteca de compras da Google
+Play. Essa biblioteca pode enviar ao Google dados técnicos sobre o funcionamento das compras. As informações das
+notificações nunca passam por ela.
 
 ## Como apagar seus dados
 
@@ -67,6 +81,7 @@ Não vendemos, compartilhamos nem usamos essas informações para publicidade.
 
 - **Acesso a notificações** (celular): para ler as notificações dos aplicativos compatíveis.
 - **Rodar em segundo plano** (celular): para o Android não fechar o app enquanto você acompanha um pedido.
+- **Internet e compras pela Google Play** (celular): usadas apenas para as compras do Tiny Peek Pro.
 - **Vibração e notificações** (relógio): para avisar quando algo muda e manter o pedido visível no mostrador.
 
 ## Crianças
