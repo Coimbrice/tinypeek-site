@@ -72,6 +72,11 @@ Não vendemos, compartilhamos nem usamos essas informações para publicidade.
 Se o backup do Android estiver ativado no celular, o que o app guarda nele pode ser incluído no backup da sua conta
 Google. Nós não temos acesso a esse backup.
 
+## Como os dados são protegidos
+
+Os dados ficam na área privada do app, que outros apps não acessam. O envio ao relógio é criptografado, segundo o
+Google.
+
 ## Compras
 
 O Tiny Peek é grátis para baixar, e o Tiny Peek Pro pode ser comprado dentro do app, como compra única ou
@@ -117,5 +122,7 @@ Se esta política mudar, a nova versão será publicada nesta página, com a dat
 ## Contato
 
 Dúvidas sobre privacidade: coimbricedev@gmail.com
+
+Se você nos escrever, usamos seu e-mail e sua mensagem só para responder.
 
 Responsável: Luís Henrique Coimbra Evangelista
