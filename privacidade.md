@@ -4,7 +4,7 @@ permalink: /privacidade/
 ---
 # Política de privacidade do Tiny Peek
 
-Última atualização: 1º de novembro de 2026
+Última atualização: 26 de dezembro de 2026
 
 O Tiny Peek mostra no seu relógio Wear OS as informações de notificações de outros aplicativos, como aplicativos
 de corrida e de entrega. Assim, você acompanha o que importa sem precisar tirar o celular do bolso. Esta página
@@ -14,7 +14,8 @@ explica quais informações o app usa, onde elas ficam e como apagá-las.
 
 - O Tiny Peek só usa as notificações dos aplicativos compatíveis, listados abaixo.
 - As informações vão apenas do seu celular para o seu relógio.
-- O app não tem servidor e não envia essas informações para nós nem para outras empresas.
+- O Tiny Peek não tem servidor. Nós não recebemos nem temos acesso a essas informações.
+- A conexão com o relógio é feita pelo Wear OS e pode passar pela internet, por servidores do Google.
 - As compras do Tiny Peek Pro são feitas pela Google Play. O app nunca recebe seus dados de pagamento.
 - Não há conta, anúncios nem rastreamento.
 
@@ -45,20 +46,30 @@ Das notificações dos aplicativos compatíveis, o app usa apenas o que aparece 
 ## Para onde os dados vão
 
 As informações são enviadas apenas para o relógio pareado com o seu celular. Essa conexão é feita pelo próprio
-Wear OS, sistema do Google, pelo mesmo caminho que o celular usa para falar com o relógio. O Tiny Peek não tem
-servidor próprio e não envia essas informações pela internet.
+Wear OS, sistema do Google, pelo mesmo caminho que o celular usa para falar com o relógio.
+
+Dependendo da conexão disponível, as informações vão por Bluetooth ou pela internet, passando por servidores do
+Google, que também podem ser usados para manter o celular e o relógio sincronizados. Segundo o Google, tudo o que
+passa por esses servidores é
+[criptografado de ponta a ponta](https://developer.android.com/training/wearables/data/overview).
+
+O Tiny Peek não tem servidor próprio. Nós não recebemos nem temos acesso a essas informações.
 
 Não vendemos, compartilhamos nem usamos essas informações para publicidade.
 
 ## O que fica guardado
 
 - **No celular:** um histórico dos últimos 30 pedidos acompanhados, com data e hora, nome do motorista, veículo,
-  cor, placa e se o pedido foi cancelado. O código de confirmação (PIN) não é guardado. Esse histórico fica só no
-  armazenamento do app.
+  cor, placa e se o pedido foi cancelado. O código de confirmação (PIN) não entra no histórico.
+- **Pedido em andamento, no celular:** as informações mostradas no widget, incluindo o PIN. Elas são apagadas quando
+  o pedido termina ou substituídas quando chega um novo.
 - **No relógio:** apenas as informações do último pedido, que são substituídas quando chega um novo.
 - **Sobre o Tiny Peek Pro, no celular:** se o Pro foi comprado, quantas corridas grátis já foram usadas e a placa
   (ou, sem placa, o nome do motorista) da última corrida contada no teste grátis, para não contar a mesma corrida
   duas vezes.
+
+Se o backup do Android estiver ativado no celular, o que o app guarda nele pode ser incluído no backup da sua conta
+Google. Nós não temos acesso a esse backup.
 
 ## Compras
 
@@ -75,7 +86,8 @@ notificações nunca passam por ela.
 
 - Para apagar o histórico, abra o app no celular, vá em **Histórico** e toque em **Limpar**.
 - Para parar a leitura de notificações, desative o Tiny Peek em **Configurações → Acesso a notificações**.
-- Desinstalar o app do celular e do relógio apaga tudo o que ele guardou.
+- Desinstalar o app do celular e do relógio apaga tudo o que ele guardou nos aparelhos. O backup do Android, se
+  estiver ativado, é gerenciado nas configurações da sua conta Google.
 
 ## Permissões
 
