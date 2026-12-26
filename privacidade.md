@@ -63,7 +63,8 @@ Não vendemos, compartilhamos nem usamos essas informações para publicidade.
   cor, placa e se o pedido foi cancelado. O código de confirmação (PIN) não entra no histórico.
 - **Pedido em andamento, no celular:** as informações mostradas no widget, incluindo o PIN. Elas são apagadas quando
   o pedido termina ou substituídas quando chega um novo.
-- **No relógio:** apenas as informações do último pedido, que são substituídas quando chega um novo.
+- **No relógio:** as informações do pedido em andamento, apagadas quando ele termina. Se o pedido for cancelado, elas
+  ficam até chegar um novo.
 - **Sobre o Tiny Peek Pro, no celular:** se o Pro foi comprado, quantas corridas grátis já foram usadas e a placa
   (ou, sem placa, o nome do motorista) da última corrida contada no teste grátis, para não contar a mesma corrida
   duas vezes.
@@ -75,16 +76,19 @@ Google. Nós não temos acesso a esse backup.
 
 O Tiny Peek é grátis para baixar, e o Tiny Peek Pro pode ser comprado dentro do app, como compra única ou
 assinatura anual. O pagamento é feito pelo sistema da Google Play, que segue a
-[Política de Privacidade do Google](https://policies.google.com/privacy). O app recebe da Google Play apenas a
-confirmação de que o Pro foi comprado e nunca tem acesso aos seus dados de pagamento.
+[Política de Privacidade do Google](https://policies.google.com/privacy). O app recebe da Google Play os
+dados necessários para liberar o Pro, como o produto e um código da compra. Nós podemos ver informações básicas do
+pedido no painel da Google Play, mas nunca os dados do seu cartão.
 
 Para isso, o app do celular tem permissão de acesso à internet, usada apenas pela biblioteca de compras da Google
 Play. Essa biblioteca pode enviar ao Google dados técnicos sobre o funcionamento das compras. As informações das
-notificações nunca passam por ela.
+notificações nunca passam por ela. A conexão com o relógio não usa essa permissão: ela é feita pelo Google Play
+Services.
 
 ## Como apagar seus dados
 
 - Para apagar o histórico, abra o app no celular, vá em **Histórico** e toque em **Limpar**.
+- Para apagar tudo sem desinstalar, vá em **Configurações → Apps → Tiny Peek → Armazenamento → Limpar dados**.
 - Para parar a leitura de notificações, desative o Tiny Peek em **Configurações → Acesso a notificações**.
 - Desinstalar o app do celular e do relógio apaga tudo o que ele guardou nos aparelhos. O backup do Android, se
   estiver ativado, é gerenciado nas configurações da sua conta Google.
