@@ -6,9 +6,9 @@ permalink: /privacidade/
 
 Última atualização: 26 de dezembro de 2026
 
-O Tiny Peek mostra no seu relógio Wear OS as informações de notificações de outros aplicativos, como aplicativos
-de corrida e de entrega. Assim, você acompanha o que importa sem precisar tirar o celular do bolso. Esta página
-explica quais informações o app usa, onde elas ficam e como apagá-las.
+O Tiny Peek mostra no seu relógio Wear OS as informações de pedidos de aplicativos compatíveis, como o Uber. Assim,
+você acompanha o que importa sem precisar tirar o celular do bolso. Esta página explica quais informações o app usa,
+onde elas ficam e como apagá-las.
 
 ## Resumo
 
